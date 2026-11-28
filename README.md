@@ -19,17 +19,7 @@
 
 ---
 
-### 🔧 What I'm building
-
-**🏠 [homelab](https://github.com/Alh1nai/homelab)**: my self-hosted infrastructure. A VPS front door, a Raspberry Pi 5 and a private WireGuard tailnet, with zero ports open at home.
-
-| Project | What it is |
-|---|---|
-| 🛡️ [**tailnet-edge-gateway**](https://github.com/Alh1nai/tailnet-edge-gateway) | Caddy + self-hosted headscale/DERP on a hardened VPS, with least-privilege ACLs and tailnet-only webhooks |
-| 🍓 [**pi5-selfhosted-stack**](https://github.com/Alh1nai/pi5-selfhosted-stack) | Nextcloud, Vaultwarden, n8n, Jellyfin on a Pi 5, segmented networks, encrypted restic backups |
-| 🔒 [**luks-btrfs-nas**](https://github.com/Alh1nai/luks-btrfs-nas) | Multi-disk LUKS2 + btrfs, manual unlock, immutable-mountpoint guard against Docker races |
-
-**⚔️ Offensive tooling**
+### ⚔️ What I'm building
 
 | Project | What it is |
 |---|---|
