@@ -14,7 +14,7 @@
 - 🎯 **OSCP-certified** penetration tester focused on internal infrastructure and **Active Directory**
 - 🔍 Experience on real-world **internal network pentests and post-breach incident response**: network mapping, attack-path discovery, and writing remediation & hardening plans
 - 📚 Currently working through **PEN-300 / OSEP**: evasion, AD exploitation, C# tradecraft
-- 🐍 Learning by building: writing my own **Python offensive tooling** from scratch
+- 🐍 Building my own **Python offensive tooling**, starting with [async-recon](https://github.com/Alh1nai/async-recon)
 - 🧭 Long-term goal: **OSEE (EXP-401)** and my own independent pentesting practice
 
 ---
@@ -29,7 +29,13 @@
 | 🍓 [**pi5-selfhosted-stack**](https://github.com/Alh1nai/pi5-selfhosted-stack) | Nextcloud, Vaultwarden, n8n, Jellyfin on a Pi 5, segmented networks, encrypted restic backups |
 | 🔒 [**luks-btrfs-nas**](https://github.com/Alh1nai/luks-btrfs-nas) | Multi-disk LUKS2 + btrfs, manual unlock, immutable-mountpoint guard against Docker races |
 
-**Coming next:** `async-recon` (async Python recon engine) · `osint-stack` (SpiderFoot + n8n) · `osep-notes`
+**⚔️ Offensive tooling**
+
+| Project | What it is |
+|---|---|
+| 🔎 [**async-recon**](https://github.com/Alh1nai/async-recon) | Fast asyncio TCP scanner in pure Python: banner grabbing, TLS detection, NDJSON output, ~14k ports/s, zero dependencies |
+
+**Coming next:** `osint-stack` (SpiderFoot + n8n) · `osep-notes`
 
 ---
 
