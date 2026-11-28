@@ -27,6 +27,16 @@
 
 **Coming next:** `osint-stack` (SpiderFoot + n8n) · `osep-notes`
 
+### 🤝 Contributions
+
+**🏠 [missingarm/homelab](https://github.com/missingarm/homelab)**: a self-hosted lab I help build and run. A VPS front door, a Raspberry Pi 5 and a private WireGuard tailnet, with zero ports open at home.
+
+| Project | What it is |
+|---|---|
+| 🛡️ [**tailnet-edge-gateway**](https://github.com/missingarm/tailnet-edge-gateway) | Caddy + self-hosted headscale/DERP on a hardened VPS, with least-privilege ACLs |
+| 🍓 [**pi5-selfhosted-stack**](https://github.com/missingarm/pi5-selfhosted-stack) | Jellyfin, Seerr, Nextcloud, Vaultwarden and n8n on a Pi 5, with encrypted backups |
+| 🔒 [**luks-btrfs-nas**](https://github.com/missingarm/luks-btrfs-nas) | Multi-disk LUKS2 + btrfs NAS with manual unlock |
+
 ---
 
 ### 🧰 Toolbox
